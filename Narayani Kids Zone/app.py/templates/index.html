@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Narayani Kids Zone | Small Class Size | Parbatipur Chitwan</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #FFF9F0;
+            color: #5D4037;
+            line-height: 1.6;
+            scroll-behavior: smooth;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            background: linear-gradient(135deg, #FFF3E0 0%, #FFE0B2 100%);
+            padding: 20px 0;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo h1 {
+            font-size: 28px;
+            color: #26A69A;
+            font-weight: 800;
+        }
+
+        .logo p {
+            font-size: 14px;
+            color: #FF8A65;
+            font-weight: 500;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #5D4037;
+            font-weight: 600;
+            transition: 0.3s;
+            padding: 8px 0;
+            cursor: pointer;
+        }
+
+        nav a:hover, nav a.active {
+            color: #FF8A65;
+            border-bottom: 3px solid #FF8A65;
+        }
+
+        .flex-between {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .hero {
+            background: url('https://images.unsplash.com/photo-1503676260728-1c00da094a0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+            background-blend-mode: overlay;
+            background-color: rgba(255, 243, 224, 0.88);
+            padding: 80px 0;
+            text-align: center;
+            border-radius: 0 0 50px 50px;
+        }
+
+        .hero h2 {
+            font-size: 48px;
+            color: #26A69A;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            max-width: 700px;
+            margin: 0 auto 30px;
+        }
+
+        .btn {
+            background: #FF8A65;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-block;
+            transition: 0.3s;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: #26A69A;
+            transform: scale(1.05);
+        }
+
+        .highlight-banner {
+            background: linear-gradient(120deg, #26A69A, #1E8A7A);
+            color: white;
+            border-radius: 60px;
+            padding: 25px 30px;
+            margin: -30px auto 30px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        .highlight-grid {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .highlight-item {
+            text-align: center;
+            background: rgba(255,255,255,0.2);
+            padding: 12px 25px;
+            border-radius: 50px;
+        }
+
+        .highlight-number {
+            font-size: 36px;
+            font-weight: 800;
+            display: block;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 36px;
+            margin: 60px 0 30px;
+            color: #FF8A65;
+        }
+
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+
+        .card {
+            background: white;
+            border-radius: 30px;
+            padding: 30px 20px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            transition: 0.3s;
+            border-bottom: 5px solid #FFE0B2;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            border-bottom-color: #FF8A65;
+        }
+
+        .card i {
+            font-size: 50px;
+            color: #26A69A;
+            margin-bottom: 20px;
+        }
+
+        .friday-box {
+            background: linear-gradient(120deg, #FFE0B2, #FFF3E0);
+            border-radius: 50px;
+            padding: 40px;
+            text-align: center;
+            margin: 50px 0;
+            border: 3px dashed #FF8A65;
+        }
+
+        .bookfree {
+            background: #FF8A65;
+            color: white;
+            border-radius: 60px;
+            padding: 10px 20px;
+            display: inline-block;
+            font-weight: bold;
+            margin: 15px 0;
+        }
+
+        .timetable {
+            background: white;
+            border-radius: 40px;
+            padding: 30px;
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: center;
+            border-bottom: 1px solid #FFE0B2;
+        }
+
+        th {
+            background: #26A69A;
+            color: white;
+        }
+
+        .form-container {
+            background: white;
+            border-radius: 40px;
+            padding: 40px;
+            max-width: 500px;
+            margin: 0 auto;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        .form-group input, .form-group select {
+            width: 100%;
+            padding: 12px 15px;
+            border: 2px solid #FFE0B2;
+            border-radius: 30px;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .form-group input:focus, .form-group select:focus {
+            outline: none;
+            border-color: #FF8A65;
+        }
+
+        .alert {
+            padding: 15px;
+            border-radius: 30px;
+            margin-bottom: 20px;
+            display: none;
+        }
+
+        .alert-success {
+            background: #E8F5E9;
+            color: #2E7D32;
+            border: 1px solid #A5D6A7;
+        }
+
+        .alert-error {
+            background: #FFEBEE;
+            color: #C62828;
+            border: 1px solid #FFCDD2;
+        }
+
+        .parent-meeting {
+            background: linear-gradient(135deg, #E8F5E9, #C8E6C9);
+            border-radius: 40px;
+            padding: 30px;
+            text-align: center;
+            margin: 40px 0;
+            border: 3px solid #26A69A;
+        }
+
+        footer {
+            background: #5D4037;
+            color: #FFE0B2;
+            text-align: center;
+            padding: 40px 0;
+            margin-top: 60px;
+        }
+
+        @media (max-width: 768px) {
+            .hero h2 { font-size: 32px; }
+            .flex-between { flex-direction: column; gap: 15px; }
+            nav ul { justify-content: center; }
+        }
+
+        .page-section {
+            display: none;
+        }
+        .page-section.active {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container flex-between">
+        <div class="logo">
+            <h1><i class="fas fa-child"></i> Narayani Kids Zone</h1>
+            <p>📍 Parbatipur-21, Bharatpur, Chitwan | Montessori since 2024</p>
+        </div>
+        <nav>
+            <ul>
+                <li><a onclick="showTab('home')" class="nav-link active" id="homeLink">Home</a></li>
+                <li><a onclick="showTab('curriculum')" class="nav-link" id="curriculumLink">Curriculum</a></li>
+                <li><a onclick="showTab('timetable')" class="nav-link" id="timetableLink">Timetable</a></li>
+                <li><a onclick="showTab('bookfree')" class="nav-link" id="bookfreeLink">Book Free Friday</a></li>
+                <li><a onclick="showTab('admission')" class="nav-link" id="admissionLink">Admission</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<!-- HOME TAB -->
+<div id="homeTab" class="page-section active">
+    <section class="hero">
+        <div class="container">
+            <h2>🌸 Growing Smart, Singing Loud, <br> Exploring Our World 🌸</h2>
+            <p>A warm, joyful Montessori in Parbatipur where every child feels at home. Play. Learn. Dance. Sing.</p>
+            <a onclick="showTab('admission')" class="btn"><i class="fas fa-heart"></i> Enroll Today</a>
+        </div>
+    </section>
+
+    <div class="container">
+        <div class="highlight-banner">
+            <h3><i class="fas fa-star"></i> Why Parents Love Us <i class="fas fa-star"></i></h3>
+            <div class="highlight-grid">
+                <div class="highlight-item"><i class="fas fa-users"></i><span class="highlight-number">Only 18</span><span>Students per class</span></div>
+                <div class="highlight-item"><i class="fas fa-arrows-alt"></i><span class="highlight-number">Spacious</span><span>600+ sq ft classrooms</span></div>
+                <div class="highlight-item"><i class="fas fa-chalkboard-user"></i><span class="highlight-number">1:6</span><span>Teacher-Student Ratio</span></div>
+                <div class="highlight-item"><i class="fas fa-tree"></i><span class="highlight-number">Big Play Yard</span><span>2500+ sq ft outdoor</span></div>
+            </div>
+        </div>
+
+        <div class="card-grid">
+            <div class="card"><i class="fas fa-chalkboard"></i><h3>📏 Only 18 Students/Class</h3><p>Limited seats! Small batches ensure every child gets personal attention.</p></div>
+            <div class="card"><i class="fas fa-building"></i><h3>🏫 Spacious Classrooms</h3><p>600+ sq ft per room – Montessori corners, library nook, free movement.</p></div>
+            <div class="card"><i class="fas fa-shield-alt"></i><h3>Safe & Child-Friendly</h3><p>Soft flooring, rounded corners, CCTV, trained female teachers.</p></div>
+            <div class="card"><i class="fas fa-hand-peace"></i><h3>Personal Cubbies</h3><p>Individual storage for each of the 18 students.</p></div>
+        </div>
+
+        <div class="parent-meeting">
+            <i class="fas fa-calendar-check" style="font-size: 50px; color:#26A69A;"></i>
+            <h3>👨‍👩‍👧 Parent Meeting – Once a Month</h3>
+            <p><strong>Every last Saturday of the month | 11:00 AM – 1:00 PM</strong></p>
+            <p>📋 Progress discussion | 📚 Child portfolio review | 🎭 Performance showcase | 💬 Open house with teachers</p>
+        </div>
+    </div>
+</div>
+
+<!-- CURRICULUM TAB (CDC on top) -->
+<div id="curriculumTab" class="page-section">
+    <div class="container">
+        <h2 class="section-title">📚 CDC-Aligned Curriculum</h2>
+        <p class="section-subtitle" style="text-align:center; margin-bottom:40px;">Following Nepal's Curriculum Development Centre (CDC) guidelines for Nursery, LKG & UKG</p>
+
+        <div class="card-grid">
+            <div class="card"><i class="fas fa-language"></i><h3>English</h3><p>Phonics, pre-writing strokes, capital/small letters, vocabulary, simple sentences, reading comprehension</p></div>
+            <div class="card"><i class="fas fa-leaf"></i><h3>नेपाली</h3><p>स्वर, व्यञ्जन, बाह्रखरी, शब्द निर्माण, कथा लेखन</p></div>
+            <div class="card"><i class="fas fa-calculator"></i><h3>Mathematics</h3><p>Numbers 1-200, addition/subtraction, multiplication tables 2-5, money, ascending order</p></div>
+            <div class="card"><i class="fas fa-globe-asia"></i><h3>Hamro Serophero</h3><p>Myself, family, community helpers, seasons, festivals, our Nepal, environment</p></div>
+            <div class="card"><i class="fas fa-flask"></i><h3>Science & Health</h3><p>Body parts, plants, animals, weather, living/non-living, sky objects, clothes by season</p></div>
+            <div class="card"><i class="fas fa-hands-helping"></i><h3>Montessori Life Skills</h3><p>Pouring, buttoning, sorting, threading, folding, sweeping, gardening</p></div>
+        </div>
+    </div>
+</div>
+
+<!-- TIMETABLE TAB (Weekly glance + Every day is an adventure + Parent meeting) -->
+<div id="timetableTab" class="page-section">
+    <div class="container">
+        <h2 class="section-title">⏰ Weekly Glance (Nursery / LKG / UKG)</h2>
+        <div class="timetable">
+            <table>
+                <thead><tr><th>Day</th><th>10-10:50</th><th>10:50-11:40</th><th>11:40-12:30</th><th>12:30-1:20</th><th>1:20-2:10</th><th>2:10-3:00</th><th>3:00-3:50</th></tr></thead>
+                <tbody>
+                    <tr><td><strong>Mon-Thu</strong></td><td>English</td><td>Nepali</td><td>🍎 Break</td><td>Maths</td><td>Serophero</td><td>🍛 Lunch</td><td>Science</td></tr>
+                    <tr style="background:#FFF3E0;"><td><strong>FRIDAY</strong><br>📖 Book Free</td><td>Oral English</td><td>Oral Nepali</td><td>🍎 Break</td><td>Mental Maths</td><td>🎵 Singing</td><td>🍛 Lunch</td><td>💃 Dancing</td></tr>
+                </tbody>
+            </table>
+            <p style="margin-top: 20px; text-align:center;">✨ 50 min each class | 50 min break | 50 min lunch ✨</p>
+        </div>
+
+        <h2 class="section-title">🎈 Every Day is an Adventure</h2>
+        <div class="card-grid">
+            <div class="card"><i class="fas fa-palette"></i><h3>Art & Craft</h3><p>Finger painting, clay, paper folding, seasonal crafts</p></div>
+            <div class="card"><i class="fas fa-tree"></i><h3>Nature Walk</h3><p>Exploring plants, leaves, seasons, insect observation</p></div>
+            <div class="card"><i class="fas fa-drumstick-bite"></i><h3>Storytelling & Puppets</h3><p>Panchatantra, moral tales, role play, story creation</p></div>
+            <div class="card"><i class="fas fa-futbol"></i><h3>Outdoor Play</h3><p>Running, ball games, swings, slides, obstacle courses</p></div>
+            <div class="card"><i class="fas fa-brain"></i><h3>Puzzle Time</h3><p>Logic puzzles, matching games, memory cards</p></div>
+            <div class="card"><i class="fas fa-seedling"></i><h3>Kitchen Garden</h3><p>Planting seeds, watering plants, harvesting vegetables</p></div>
+        </div>
+
+        <div class="parent-meeting">
+            <i class="fas fa-calendar-alt" style="font-size: 50px;"></i>
+            <h3>👪 Monthly Parent Meeting</h3>
+            <p><strong>Last Saturday of every month | 11:00 AM – 1:00 PM</strong></p>
+            <p>✅ Individual child progress report | ✅ Classroom observation | ✅ Upcoming events planning | ✅ Parent-teacher Q&A</p>
+        </div>
+    </div>
+</div>
+
+<!-- BOOK FREE FRIDAY TAB -->
+<div id="bookfreeTab" class="page-section">
+    <div class="container">
+        <div class="friday-box" style="margin-top: 40px;">
+            <i class="fas fa-calendar-alt" style="font-size: 50px; color:#FF8A65;"></i>
+            <h3>🎉 FRIDAY = BOOK FREE DAY 🎉</h3>
+            <div class="bookfree">📚 No Textbooks | ✍️ No Notebooks | 🖊️ No Pens</div>
+            <p><strong>🌸 Oral English & Nepali | 🧠 Mental Maths Games | 🎵 50 min Singing | 💃 50 min Dancing</strong></p>
+            <p>✨ Last Friday of every month: <strong>Book Free Mela</strong> with Parents! ✨</p>
+        </div>
+
+        <div class="card-grid">
+            <div class="card"><i class="fas fa-microphone-alt"></i><h3>Oral English</h3><p>Action rhymes, picture talking, show & tell, Q&A circle, drama play</p></div>
+            <div class="card"><i class="fas fa-comment-dots"></i><h3>Oral Nepali</h3><p>मौखिक कविता, कथा सुनाइ, चित्र वर्णन, भूमिका निर्वाह</p></div>
+            <div class="card"><i class="fas fa-calculator"></i><h3>Mental Maths</h3><p>Finger counting, bead abacus, number jumping game, oral puzzles</p></div>
+            <div class="card"><i class="fas fa-music"></i><h3>Singing Class (50 min)</h3><p>Action rhymes, patriotic songs, Nepali folk, national anthem</p></div>
+            <div class="card"><i class="fas fa-dance"></i><h3>Dancing Class (50 min)</h3><p>Free movement, Nepali folk steps, Tharu stick dance, yoga dance</p></div>
+        </div>
+    </div>
+</div>
+
+<!-- ADMISSION TAB with Form -->
+<div id="admissionTab" class="page-section">
+    <div class="container">
+        <h2 class="section-title">📝 Secure Admission</h2>
+        <p class="section-subtitle" style="text-align:center;">Limited seats – Only 18 students per class. Fill the form below.</p>
+
+        <div id="liveSeats" class="highlight-banner" style="background: #26A69A; margin-top: 0;">
+            <h3>🎯 Live Seat Availability</h3>
+            <div class="highlight-grid" id="seatStats">
+                <div class="highlight-item">Loading...</div>
+            </div>
+        </div>
+
+        <div class="form-container">
+            <div id="formAlert" class="alert"></div>
+            <form id="enrollForm">
+                <div class="form-group">
+                    <label><i class="fas fa-user"></i> Parent Full Name *</label>
+                    <input type="text" id="parent_name" required placeholder="e.g., Ram Prasad Adhikari">
+                </div>
+                <div class="form-group">
+                    <label><i class="fas fa-phone"></i> Phone Number *</label>
+                    <input type="tel" id="phone" required placeholder="98XXXXXXXX (10 digits)">
+                </div>
+                <div class="form-group">
+                    <label><i class="fas fa-child"></i> Child's Full Name *</label>
+                    <input type="text" id="child_name" required placeholder="e.g., Aaditya Adhikari">
+                </div>
+                <div class="form-group">
+                    <label><i class="fas fa-calendar"></i> Child's Age (years) *</label>
+                    <input type="number" id="child_age" step="0.5" min="1.5" max="6" required placeholder="1.5 to 6 years">
+                </div>
+                <div class="form-group">
+                    <label><i class="fas fa-graduation-cap"></i> Applying for Class *</label>
+                    <select id="class_name" required>
+                        <option value="">Select Class</option>
+                        <option value="Nursery">Nursery (1.5–3 years)</option>
+                        <option value="LKG">LKG (3–4.5 years)</option>
+                        <option value="UKG">UKG (4.5–6 years)</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn" style="width: 100%;"><i class="fas fa-paper-plane"></i> Submit Enrollment</button>
+            </form>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <div class="container">
+        <p>🌻 Narayani Kids Zone – Where little hands grow, little voices sing, and little hearts explore. 🌻</p>
+        <p><strong>🏫 Only 18 students per class | 📏 Spacious classrooms | 🌳 Big playground</strong></p>
+        <p>© 2026 | Affiliated with CDC Nepal | Montessori Curriculum | Parent Meeting: Last Saturday every month</p>
+    </div>
+</footer>
+
+<script>
+    function showTab(tabName) {
+        // Hide all tabs
+        document.getElementById('homeTab').classList.remove('active');
+        document.getElementById('curriculumTab').classList.remove('active');
+        document.getElementById('timetableTab').classList.remove('active');
+        document.getElementById('bookfreeTab').classList.remove('active');
+        document.getElementById('admissionTab').classList.remove('active');
+        
+        // Show selected tab
+        document.getElementById(tabName + 'Tab').classList.add('active');
+        
+        // Update active nav link
+        const navLinks = document.querySelectorAll('.nav-link');
+        navLinks.forEach(link => link.classList.remove('active'));
+        document.getElementById(tabName + 'Link').classList.add('active');
+        
+        // Load seat stats when admission tab opens
+        if(tabName === 'admission') {
+            loadSeatStats();
+        }
+    }
+
+    async function loadSeatStats() {
+        try {
+            const response = await fetch('/stats');
+            const data = await response.json();
+            const seatStatsDiv = document.getElementById('seatStats');
+            seatStatsDiv.innerHTML = `
+                <div class="highlight-item"><strong>Nursery</strong><br>${data.Nursery.filled}/${data.Nursery.total}<br>${data.Nursery.available} left</div>
+                <div class="highlight-item"><strong>LKG</strong><br>${data.LKG.filled}/${data.LKG.total}<br>${data.LKG.available} left</div>
+                <div class="highlight-item"><strong>UKG</strong><br>${data.UKG.filled}/${data.UKG.total}<br>${data.UKG.available} left</div>
+            `;
+        } catch(e) {
+            console.error('Could not load stats', e);
+        }
+    }
+
+    const form = document.getElementById('enrollForm');
+    const alertDiv = document.getElementById('formAlert');
+
+    form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        
+        const formData = new URLSearchParams();
+        formData.append('parent_name', document.getElementById('parent_name').value);
+        formData.append('phone', document.getElementById('phone').value);
+        formData.append('child_name', document.getElementById('child_name').value);
+        formData.append('child_age', document.getElementById('child_age').value);
+        formData.append('class_name', document.getElementById('class_name').value);
+        
+        try {
+            const response = await fetch('/enroll', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                body: formData
+            });
+            
+            const result = await response.json();
+            
+            if(result.success) {
+                alertDiv.className = 'alert alert-success';
+                alertDiv.style.display = 'block';
+                alertDiv.innerHTML = `<i class="fas fa-check-circle"></i> ${result.message}`;
+                form.reset();
+                loadSeatStats();
+                setTimeout(() => {
+                    alertDiv.style.display = 'none';
+                }, 5000);
+            } else {
+                alertDiv.className = 'alert alert-error';
+                alertDiv.style.display = 'block';
+                alertDiv.innerHTML = `<i class="fas fa-exclamation-triangle"></i> ${result.error}`;
+            }
+        } catch(error) {
+            alertDiv.className = 'alert alert-error';
+            alertDiv.style.display = 'block';
+            alertDiv.innerHTML = `<i class="fas fa-exclamation-triangle"></i> Network error. Please try again.`;
+        }
+    });
+</script>
+
+</body>
+</html>
